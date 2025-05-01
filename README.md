@@ -1,3 +1,3 @@
 # trekking
  
-Live version: https://dervanovicaisa.github.io/
+Live version: https://Trekking-App.github.io/
